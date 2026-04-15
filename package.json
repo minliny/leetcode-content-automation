@@ -1,0 +1,9 @@
+{
+  "name": "leetcode-content-automation",
+  "private": true,
+  "version": "0.1.0",
+  "description": "LeetCode content generation, review, scheduling, and blog delivery automation",
+  "scripts": {
+    "test": "echo \"todo\""
+  }
+}
